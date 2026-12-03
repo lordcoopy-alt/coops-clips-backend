@@ -15,7 +15,8 @@ const PORT = process.env.PORT || 8080;
 const allowed = new Set([
   "https://www.coopscoops.uk",
   "https://coopscoops.uk",
-  "http://localhost:5173"
+"https://coops-frontend-release-aug15.pages.dev",
+"http://localhost:5173"
 ]);
 app.use(cors({
   origin: (origin, cb) => {
